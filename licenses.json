@@ -1,17 +1,1 @@
-{
-  "revoked": [],
-  "bindings": {
-    "SHKET-EB0B0E-A-P-1800374897-10F29FF69BA0A9DD": "F656-5B0E-1B33-877B-CD4A-6C00-8FB4-80EB",
-    "SHKET-84E00B-A-B-1800375200-B22F45AB77BB2E23": "F656-5B0E-1B33-877B-CD4A-6C00-8FB4-80EB",
-    "SHKET-4144AB-A-P-1800375875-C1B27DAC4A3ECD63": "F656-5B0E-1B33-877B-CD4A-6C00-8FB4-80EB",
-    "SHKET-258B81-B-B-1805560311-E0C7D17D43EC155D": "F656-5B0E-1B33-877B-CD4A-6C00-8FB4-80EB",
-    "SHKET-8D5EE7-A-P-1800376622-1697CCF0937245B6": "F656-5B0E-1B33-877B-CD4A-6C00-8FB4-80EB",
-    "SHKET-8D2C43-A-P-1800386171-8B22726283428803": "F656-5B0E-1B33-877B-CD4A-6C00-8FB4-80EB",
-    "SHKET-6EEF01-L-B-0-275BC170E3373E75": "CB49-D938-C16C-6605-980D-BBAB-0D77-7985",
-    "SHKET-4FB2AC-L-B-0-9D3F995F127423A8": "F656-5B0E-1B33-877B-CD4A-6C00-8FB4-80EB"
-  },
-  "client_url": "https://github.com/max-allah/ShketHWID/releases/download/client/shket.jar",
-  "client_sha256": "4e5d67a1993fba0e3523bcf6dcf437783d7687150c8e0549fae732b9abe2db23",
-  "client_url_free": "https://github.com/max-allah/ShketHWID/releases/download/client/shket-free.jar",
-  "client_sha256_free": "ed869df935f280025d4ef08bfcf0d7f4d8e6cdac5314aad09850a5e4b4f5e649"
-}
+{"revoked":[],"bindings":{},"client_url":"https://github.com/max-allah/ShketHWID/releases/download/client/shket.jar","client_sha256":"4e5d67a1993fba0e3523bcf6dcf437783d7687150c8e0549fae732b9abe2db23","client_url_free":"https://github.com/max-allah/ShketHWID/releases/download/client/shket-free.jar","client_sha256_free":"ed869df935f280025d4ef08bfcf0d7f4d8e6cdac5314aad09850a5e4b4f5e649"}
